@@ -10,7 +10,7 @@ on:
       - main
 
 env:
-  RUST_VERSION: "1.88"
+  RUST_VERSION: "1.90"
   NIGHTLY_VERSION: nightly-2025-03-30
   CARGO_TERM_COLOR: always
   CARGO_INCREMENTAL: 0
